@@ -174,9 +174,9 @@
   <div>
     <p class="page-eyebrow">Vista · Purchase order reconciliation</p>
     <h1 class="page-title">PO Reconciliation Dashboard</h1>
-    <p class="page-subtitle">Outstanding POs as of 12/21/2026 — POs beyond 30 days are outside payment terms</p>
+    <p class="page-subtitle">Outstanding POs as of 12/22/2026 — POs beyond 30 days are outside payment terms</p>
   </div>
-  <div class="page-date">As of December 21, 2026</div>
+  <div class="page-date">As of December 22, 2026</div>
 </div>
 
 <div class="tab-bar">
@@ -419,7 +419,7 @@
   </div>
 
   <div class="footer">
-    <span>Source: Purchase Order GL Reconciliation report as of December 21, 2026.</span>
+    <span>Source: Purchase Order GL Reconciliation report as of December 22, 2026.</span>
     <span>Click column headers to sort.</span>
   </div>
 </div>
@@ -523,36 +523,36 @@
 
 <script>
 const PRODUCE = [
-  {po:'100431',vendor:'Four Star Sales',loc:'Columbine 1',date:'11/24/2026',days:27,qty:0,amt:47520.0,qtyrecv:0,recv:47520.0,status:'within',type:'Table Grapes'},
-  {po:'100436',vendor:'VINE RIPE',loc:'Columbine 1',date:'11/25/2026',days:26,qty:0,amt:46944.0,qtyrecv:0,recv:46944.0,status:'within',type:'Table Grapes'},
-  {po:'100443',vendor:'VINE RIPE',loc:'Columbine 1',date:'12/17/2026',days:4,qty:0,amt:10800.0,qtyrecv:0,recv:10800.0,status:'within',type:'Table Grapes'},
-  {po:'100444',vendor:'VINE RIPE',loc:'Columbine 1',date:'12/17/2026',days:4,qty:0,amt:11812.5,qtyrecv:0,recv:11812.5,status:'within',type:'Table Grapes'},
-  {po:'102112A',vendor:'VINE RIPE',loc:'Columbine 1',date:'11/23/2026',days:28,qty:0,amt:47520.0,qtyrecv:0,recv:47520.0,status:'within',type:'Table Grapes'},
+  {po:'100431',vendor:'Four Star Sales',loc:'Columbine 1',date:'11/24/2026',days:28,qty:0,amt:47520.0,qtyrecv:0,recv:47520.0,status:'within',type:'Table Grapes'},
+  {po:'100436',vendor:'VINE RIPE',loc:'Columbine 1',date:'11/25/2026',days:27,qty:0,amt:46944.0,qtyrecv:0,recv:46944.0,status:'within',type:'Table Grapes'},
+  {po:'100443',vendor:'VINE RIPE',loc:'Columbine 1',date:'12/17/2026',days:5,qty:0,amt:10800.0,qtyrecv:0,recv:10800.0,status:'within',type:'Table Grapes'},
+  {po:'100444',vendor:'VINE RIPE',loc:'Columbine 1',date:'12/17/2026',days:5,qty:0,amt:11812.5,qtyrecv:0,recv:11812.5,status:'within',type:'Table Grapes'},
+  {po:'102112A',vendor:'VINE RIPE',loc:'Columbine 1',date:'11/23/2026',days:29,qty:0,amt:27720.0,qtyrecv:0,recv:27720.0,status:'within',type:'Table Grapes'},
 ];
 
 const MATERIAL = [
-  {po:'100333',vendor:'Delta Trak Inc.',loc:'Material SJV',date:'10/01/2026',days:81,qty:0,amt:1800.0,qtyrecv:0,recv:1800.0,status:'outside',type:'Material'},
-  {po:'100408',vendor:'Delta Trak Inc.',loc:'Material SJV',date:'11/03/2026',days:48,qty:0,amt:900.0,qtyrecv:0,recv:900.0,status:'outside',type:'Material'},
-  {po:'100065A',vendor:'IBS Supplies',loc:'Material SJV',date:'07/10/2026',days:164,qty:0,amt:99792.0,qtyrecv:0,recv:99792.0,status:'outside',type:'Material'},
-  {po:'100065B',vendor:'IBS Supplies',loc:'Material SJV',date:'07/10/2026',days:164,qty:0,amt:99792.0,qtyrecv:0,recv:99792.0,status:'outside',type:'Material'},
-  {po:'100065C',vendor:'IBS Supplies',loc:'Material SJV',date:'07/09/2026',days:165,qty:0,amt:99792.0,qtyrecv:0,recv:99792.0,status:'outside',type:'Material'},
-  {po:'100065D',vendor:'IBS Supplies',loc:'Material SJV',date:'09/20/2026',days:92,qty:0,amt:189604.8,qtyrecv:0,recv:189604.8,status:'outside',type:'Material'},
-  {po:'100065E',vendor:'IBS Supplies',loc:'Material SJV',date:'09/20/2026',days:92,qty:0,amt:119750.4,qtyrecv:0,recv:119750.4,status:'outside',type:'Material'},
-  {po:'100065F',vendor:'IBS Supplies',loc:'Material SJV',date:'07/13/2026',days:161,qty:0,amt:49896.0,qtyrecv:0,recv:49896.0,status:'outside',type:'Material'},
-  {po:'100065G',vendor:'IBS Supplies',loc:'Material SJV',date:'08/11/2026',days:132,qty:0,amt:119750.4,qtyrecv:0,recv:119750.4,status:'outside',type:'Material'},
-  {po:'100065H',vendor:'IBS Supplies',loc:'Material SJV',date:'07/12/2026',days:162,qty:0,amt:119750.4,qtyrecv:0,recv:119750.4,status:'outside',type:'Material'},
-  {po:'100065I',vendor:'IBS Supplies',loc:'Material SJV',date:'09/20/2026',days:92,qty:0,amt:169646.4,qtyrecv:0,recv:169646.4,status:'outside',type:'Material'},
-  {po:'100065J',vendor:'IBS Supplies',loc:'Material SJV',date:'09/20/2026',days:92,qty:0,amt:179625.6,qtyrecv:0,recv:179625.6,status:'outside',type:'Material'},
-  {po:'100065K',vendor:'IBS Supplies',loc:'Material SJV',date:'09/15/2026',days:97,qty:0,amt:229521.6,qtyrecv:0,recv:229521.6,status:'outside',type:'Material'},
-  {po:'100065L',vendor:'IBS Supplies',loc:'Material SJV',date:'09/21/2026',days:91,qty:0,amt:179625.6,qtyrecv:0,recv:179625.6,status:'outside',type:'Material'},
-  {po:'100307A',vendor:'IBS Supplies',loc:'Material SJV',date:'09/17/2026',days:95,qty:0,amt:394178.4,qtyrecv:0,recv:394178.4,status:'outside',type:'Material'},
-  {po:'100307B',vendor:'IBS Supplies',loc:'Material SJV',date:'12/06/2026',days:15,qty:0,amt:322509.6,qtyrecv:0,recv:322509.6,status:'within',type:'Material'},
-  {po:'100307C',vendor:'IBS Supplies',loc:'Material SJV',date:'12/06/2026',days:15,qty:0,amt:370288.8,qtyrecv:0,recv:370288.8,status:'within',type:'Material'},
-  {po:'100243',vendor:'Maxco Supply, Inc.',loc:'Material SJV',date:'08/23/2026',days:120,qty:0,amt:2549.25,qtyrecv:0,recv:2549.25,status:'outside',type:'Material'},
-  {po:'100321',vendor:'Mid Valley Packaging & Supply Co.',loc:'Material SJV',date:'09/27/2026',days:85,qty:0,amt:2444.0,qtyrecv:0,recv:2444.0,status:'outside',type:'Material'},
-  {po:'100326',vendor:'Mid Valley Packaging & Supply Co.',loc:'Material SJV',date:'09/28/2026',days:84,qty:0,amt:336.0,qtyrecv:0,recv:336.0,status:'outside',type:'Material'},
-  {po:'100050',vendor:'T&F Packaging LLC',loc:'Material SJV',date:'07/09/2026',days:165,qty:0,amt:110849.0,qtyrecv:0,recv:110849.0,status:'outside',type:'Material'},
-  {po:'100203',vendor:'VISTA VINEYARDS LLC',loc:'Material SJV',date:'07/24/2026',days:150,qty:0,amt:11384.1,qtyrecv:0,recv:11384.1,status:'outside',type:'Material'},
+  {po:'100333',vendor:'Delta Trak Inc.',loc:'Material SJV',date:'10/01/2026',days:82,qty:0,amt:1800.0,qtyrecv:0,recv:1800.0,status:'outside',type:'Material'},
+  {po:'100408',vendor:'Delta Trak Inc.',loc:'Material SJV',date:'11/03/2026',days:49,qty:0,amt:900.0,qtyrecv:0,recv:900.0,status:'outside',type:'Material'},
+  {po:'100065A',vendor:'IBS Supplies',loc:'Material SJV',date:'07/10/2026',days:165,qty:0,amt:99792.0,qtyrecv:0,recv:99792.0,status:'outside',type:'Material'},
+  {po:'100065B',vendor:'IBS Supplies',loc:'Material SJV',date:'07/10/2026',days:165,qty:0,amt:99792.0,qtyrecv:0,recv:99792.0,status:'outside',type:'Material'},
+  {po:'100065C',vendor:'IBS Supplies',loc:'Material SJV',date:'07/09/2026',days:166,qty:0,amt:99792.0,qtyrecv:0,recv:99792.0,status:'outside',type:'Material'},
+  {po:'100065D',vendor:'IBS Supplies',loc:'Material SJV',date:'09/20/2026',days:93,qty:0,amt:189604.8,qtyrecv:0,recv:189604.8,status:'outside',type:'Material'},
+  {po:'100065E',vendor:'IBS Supplies',loc:'Material SJV',date:'09/20/2026',days:93,qty:0,amt:119750.4,qtyrecv:0,recv:119750.4,status:'outside',type:'Material'},
+  {po:'100065F',vendor:'IBS Supplies',loc:'Material SJV',date:'07/13/2026',days:162,qty:0,amt:49896.0,qtyrecv:0,recv:49896.0,status:'outside',type:'Material'},
+  {po:'100065G',vendor:'IBS Supplies',loc:'Material SJV',date:'08/11/2026',days:133,qty:0,amt:119750.4,qtyrecv:0,recv:119750.4,status:'outside',type:'Material'},
+  {po:'100065H',vendor:'IBS Supplies',loc:'Material SJV',date:'07/12/2026',days:163,qty:0,amt:119750.4,qtyrecv:0,recv:119750.4,status:'outside',type:'Material'},
+  {po:'100065I',vendor:'IBS Supplies',loc:'Material SJV',date:'09/20/2026',days:93,qty:0,amt:169646.4,qtyrecv:0,recv:169646.4,status:'outside',type:'Material'},
+  {po:'100065J',vendor:'IBS Supplies',loc:'Material SJV',date:'09/20/2026',days:93,qty:0,amt:179625.6,qtyrecv:0,recv:179625.6,status:'outside',type:'Material'},
+  {po:'100065K',vendor:'IBS Supplies',loc:'Material SJV',date:'09/15/2026',days:98,qty:0,amt:229521.6,qtyrecv:0,recv:229521.6,status:'outside',type:'Material'},
+  {po:'100065L',vendor:'IBS Supplies',loc:'Material SJV',date:'09/21/2026',days:92,qty:0,amt:179625.6,qtyrecv:0,recv:179625.6,status:'outside',type:'Material'},
+  {po:'100307A',vendor:'IBS Supplies',loc:'Material SJV',date:'09/17/2026',days:96,qty:0,amt:394178.4,qtyrecv:0,recv:394178.4,status:'outside',type:'Material'},
+  {po:'100307B',vendor:'IBS Supplies',loc:'Material SJV',date:'12/06/2026',days:16,qty:0,amt:322509.6,qtyrecv:0,recv:322509.6,status:'within',type:'Material'},
+  {po:'100307C',vendor:'IBS Supplies',loc:'Material SJV',date:'12/06/2026',days:16,qty:0,amt:370288.8,qtyrecv:0,recv:370288.8,status:'within',type:'Material'},
+  {po:'100243',vendor:'Maxco Supply, Inc.',loc:'Material SJV',date:'08/23/2026',days:121,qty:0,amt:2549.25,qtyrecv:0,recv:2549.25,status:'outside',type:'Material'},
+  {po:'100321',vendor:'Mid Valley Packaging & Supply Co.',loc:'Material SJV',date:'09/27/2026',days:86,qty:0,amt:2444.0,qtyrecv:0,recv:2444.0,status:'outside',type:'Material'},
+  {po:'100326',vendor:'Mid Valley Packaging & Supply Co.',loc:'Material SJV',date:'09/28/2026',days:85,qty:0,amt:336.0,qtyrecv:0,recv:336.0,status:'outside',type:'Material'},
+  {po:'100050',vendor:'T&F Packaging LLC',loc:'Material SJV',date:'07/09/2026',days:166,qty:0,amt:110849.0,qtyrecv:0,recv:110849.0,status:'outside',type:'Material'},
+  {po:'100203',vendor:'VISTA VINEYARDS LLC',loc:'Material SJV',date:'07/24/2026',days:151,qty:0,amt:11384.1,qtyrecv:0,recv:11384.1,status:'outside',type:'Material'},
 ];
 
 const fmt  = n => '$' + Math.round(n).toLocaleString('en-US');
@@ -696,65 +696,65 @@ function renderSection(prefix) {
 ['m-f-status','m-f-loc','m-f-vendor'].forEach(id => document.getElementById(id).addEventListener('change', () => renderSection('m')));
 
 const GL = [
-  {reftype:'Invoice Number',refnum:'101398',vendor:'Robinson Fresh',date:'09/17/2026',days:95,amt:300.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'101539',vendor:'Robinson Fresh',date:'09/21/2026',days:91,amt:319.5,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'101540',vendor:'Robinson Fresh',date:'09/26/2026',days:86,amt:319.5,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'101683',vendor:'Allen Lund Company, LLC',date:'10/03/2026',days:79,amt:8400.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'101884',vendor:'Allen Lund Company, LLC',date:'10/22/2026',days:60,amt:9900.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'101941',vendor:'Allen Lund Company, LLC',date:'11/03/2026',days:48,amt:7600.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'102042',vendor:'Allen Lund Company, LLC',date:'11/13/2026',days:38,amt:11400.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'102083',vendor:'Allen Lund Company, LLC',date:'11/24/2026',days:27,amt:8000.0,desc:'Invoicing - AP Charge',status:'within'},
-  {reftype:'Invoice Number',refnum:'102111',vendor:'Allen Lund Company, LLC',date:'11/25/2026',days:26,amt:8200.0,desc:'Invoicing - AP Charge',status:'within'},
-  {reftype:'Invoice Number',refnum:'102134',vendor:'Allen Lund Company, LLC',date:'12/07/2026',days:14,amt:4000.0,desc:'Invoicing - AP Charge',status:'within'},
-  {reftype:'Invoice Number',refnum:'102138',vendor:'Allen Lund Company, LLC',date:'12/14/2026',days:7,amt:3800.0,desc:'Invoicing - AP Charge',status:'within'},
-  {reftype:'Invoice Number',refnum:'102139',vendor:'Allen Lund Company, LLC',date:'12/18/2026',days:3,amt:3800.0,desc:'Invoicing - AP Charge',status:'within'},
-  {reftype:'Invoice Number',refnum:'102140',vendor:'Allen Lund Company, LLC',date:'12/16/2026',days:5,amt:3800.0,desc:'Invoicing - AP Charge',status:'within'},
-  {reftype:'Invoice Number',refnum:'102145',vendor:'Allen Lund Company, LLC',date:'12/17/2026',days:4,amt:3800.0,desc:'Invoicing - AP Charge',status:'within'},
-  {reftype:'Invoice Number',refnum:'102147',vendor:'Allen Lund Company, LLC',date:'12/21/2026',days:0,amt:3800.0,desc:'Invoicing - AP Charge',status:'within'},
-  {reftype:'Invoice Number',refnum:'2610177',vendor:'Fresh Taste Produce U.S.A & Associates',date:'07/22/2026',days:152,amt:150.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'2610544',vendor:'Fresh Taste Produce U.S.A & Associates',date:'09/28/2026',days:84,amt:126.5,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'2610545',vendor:'Fresh Taste Produce U.S.A & Associates',date:'10/02/2026',days:80,amt:131.25,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'2650337',vendor:'TLS Services',date:'12/17/2026',days:4,amt:315.0,desc:'Invoicing - AP Charge',status:'within'},
-  {reftype:'Invoice Number',refnum:'2650339',vendor:'TLS Services',date:'12/17/2026',days:4,amt:575.0,desc:'Invoicing - AP Charge',status:'within'},
-  {reftype:'Invoice Number',refnum:'2670331',vendor:'TLS Services',date:'08/20/2026',days:123,amt:300.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'2671188',vendor:'TLS Services',date:'08/27/2026',days:116,amt:115.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'2671640',vendor:'VISTA VINEYARDS LLC',date:'11/03/2026',days:48,amt:25.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'2672683',vendor:'TLS Services',date:'11/17/2026',days:34,amt:300.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'2672684',vendor:'TLS Services',date:'11/17/2026',days:34,amt:115.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'2672685',vendor:'TLS Services',date:'11/17/2026',days:34,amt:115.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'2672709',vendor:'Allen Lund Company, LLC',date:'12/05/2026',days:16,amt:8800.0,desc:'Invoicing - AP Charge',status:'within'},
-  {reftype:'Invoice Number',refnum:'2690235A',vendor:'Allen Lund Company, LLC',date:'09/03/2026',days:109,amt:2628.8,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'2690287',vendor:'Fresh Taste Produce U.S.A & Associates',date:'08/10/2026',days:133,amt:990.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'2690288',vendor:'Fresh Taste Produce U.S.A & Associates',date:'08/10/2026',days:133,amt:945.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'2690349',vendor:'Fresh Taste Produce U.S.A & Associates',date:'08/27/2026',days:116,amt:975.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'2690403',vendor:'Fresh Taste Produce U.S.A & Associates',date:'09/09/2026',days:103,amt:300.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'2690514',vendor:'VISTA VINEYARDS LLC',date:'11/02/2026',days:49,amt:25.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'2690519',vendor:'VISTA VINEYARDS LLC',date:'11/04/2026',days:47,amt:25.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'2690526',vendor:'VISTA VINEYARDS LLC',date:'11/02/2026',days:49,amt:25.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'2690527',vendor:'VISTA VINEYARDS LLC',date:'11/04/2026',days:47,amt:25.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'Invoice Number',refnum:'2690540',vendor:'VISTA VINEYARDS LLC',date:'11/03/2026',days:48,amt:25.0,desc:'Invoicing - AP Charge',status:'outside'},
-  {reftype:'PO Number',refnum:'100321',vendor:'Mid Valley Packaging & Supply Co.',date:'09/27/2026',days:85,amt:460.0,desc:'Purchase Order - AP Charge',status:'outside'},
-  {reftype:'PO Number',refnum:'100333',vendor:'Delta Trak Inc.',date:'10/01/2026',days:81,amt:58.1,desc:'Purchase Order - AP Charge',status:'outside'},
-  {reftype:'PO Number',refnum:'102112A',vendor:'Allen Lund Company, LLC',date:'11/23/2026',days:28,amt:13700.0,desc:'Purchase Order - AP Charge',status:'within'},
-  {reftype:'Receiving Entry Number',refnum:'5903',vendor:'JR AG SERVICE LLC',date:'08/04/2026',days:139,amt:200.0,desc:'Receiving - AP Charge',status:'outside'},
-  {reftype:'Repack Run Number',refnum:'1108',vendor:'COLUMBINE VINEYARDS',date:'12/02/2026',days:19,amt:353.7,desc:'Repacking - AP Charge',status:'within'},
-  {reftype:'Repack Run Number',refnum:'1109',vendor:'COLUMBINE VINEYARDS',date:'12/03/2026',days:18,amt:589.2,desc:'Repacking - AP Charge',status:'within'},
-  {reftype:'Repack Run Number',refnum:'1110',vendor:'COLUMBINE VINEYARDS',date:'12/03/2026',days:18,amt:17.7,desc:'Repacking - AP Charge',status:'within'},
-  {reftype:'Repack Run Number',refnum:'1159',vendor:'COLUMBINE VINEYARDS',date:'12/08/2026',days:13,amt:553.2,desc:'Repacking - AP Charge',status:'within'},
-  {reftype:'Repack Run Number',refnum:'1171',vendor:'COLUMBINE VINEYARDS',date:'12/08/2026',days:13,amt:0.6,desc:'Repacking - AP Charge',status:'within'},
-  {reftype:'Repack Run Number',refnum:'1172',vendor:'COLUMBINE VINEYARDS',date:'12/10/2026',days:11,amt:679.2,desc:'Repacking - AP Charge',status:'within'},
-  {reftype:'Repack Run Number',refnum:'1174',vendor:'COLUMBINE VINEYARDS',date:'12/10/2026',days:11,amt:27.9,desc:'Repacking - AP Charge',status:'within'},
-  {reftype:'Repack Run Number',refnum:'1176',vendor:'COLUMBINE VINEYARDS',date:'12/14/2026',days:7,amt:502.5,desc:'Repacking - AP Charge',status:'within'},
-  {reftype:'Repack Run Number',refnum:'1178',vendor:'COLUMBINE VINEYARDS',date:'12/18/2026',days:3,amt:42.0,desc:'Repacking - AP Charge',status:'within'},
-  {reftype:'Repack Run Number',refnum:'1179',vendor:'COLUMBINE VINEYARDS',date:'12/18/2026',days:3,amt:3.9,desc:'Repacking - AP Charge',status:'within'},
-  {reftype:'Transfer Order Number',refnum:'100342',vendor:'La Jolla Cold Storage, LLC',date:'06/23/2026',days:181,amt:952.0,desc:'Transfer - AP Charge',status:'outside'},
-  {reftype:'Transfer Order Number',refnum:'100388',vendor:'La Jolla Cold Storage, LLC',date:'06/30/2026',days:174,amt:-2496.0,desc:'Transfer - AP Charge',status:'outside'},
-  {reftype:'Transfer Order Number',refnum:'100389',vendor:'La Jolla Cold Storage, LLC',date:'07/01/2026',days:173,amt:-2628.6,desc:'Transfer - AP Charge',status:'outside'},
-  {reftype:'Transfer Order Number',refnum:'101275',vendor:'JR AG SERVICE LLC',date:'09/01/2026',days:111,amt:400.0,desc:'Transfer - AP Charge',status:'outside'},
-  {reftype:'Transfer Order Number',refnum:'101387',vendor:'La Jolla Cold Storage, LLC',date:'09/08/2026',days:104,amt:-640.0,desc:'Transfer - AP Charge',status:'outside'},
-  {reftype:'Transfer Order Number',refnum:'101445',vendor:'La Jolla Cold Storage, LLC',date:'09/09/2026',days:103,amt:-1440.0,desc:'Transfer - AP Charge',status:'outside'},
-  {reftype:'Transfer Order Number',refnum:'101461',vendor:'La Jolla Cold Storage, LLC',date:'09/10/2026',days:102,amt:-1280.0,desc:'Transfer - AP Charge',status:'outside'},
-  {reftype:'Transfer Order Number',refnum:'101497',vendor:'La Jolla Cold Storage, LLC',date:'09/11/2026',days:101,amt:-1600.0,desc:'Transfer - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'101398',vendor:'Robinson Fresh',date:'09/17/2026',days:96,amt:300.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'101539',vendor:'Robinson Fresh',date:'09/21/2026',days:92,amt:319.5,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'101540',vendor:'Robinson Fresh',date:'09/26/2026',days:87,amt:319.5,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'101683',vendor:'Allen Lund Company, LLC',date:'10/03/2026',days:80,amt:8400.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'101884',vendor:'Allen Lund Company, LLC',date:'10/22/2026',days:61,amt:9900.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'101941',vendor:'Allen Lund Company, LLC',date:'11/03/2026',days:49,amt:7600.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'102042',vendor:'Allen Lund Company, LLC',date:'11/13/2026',days:39,amt:11400.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'102083',vendor:'Allen Lund Company, LLC',date:'11/24/2026',days:28,amt:8000.0,desc:'Invoicing - AP Charge',status:'within'},
+  {reftype:'Invoice Number',refnum:'102111',vendor:'Allen Lund Company, LLC',date:'11/25/2026',days:27,amt:8200.0,desc:'Invoicing - AP Charge',status:'within'},
+  {reftype:'Invoice Number',refnum:'102134',vendor:'Allen Lund Company, LLC',date:'12/07/2026',days:15,amt:4000.0,desc:'Invoicing - AP Charge',status:'within'},
+  {reftype:'Invoice Number',refnum:'102138',vendor:'Allen Lund Company, LLC',date:'12/14/2026',days:8,amt:3800.0,desc:'Invoicing - AP Charge',status:'within'},
+  {reftype:'Invoice Number',refnum:'102139',vendor:'Allen Lund Company, LLC',date:'12/18/2026',days:4,amt:3800.0,desc:'Invoicing - AP Charge',status:'within'},
+  {reftype:'Invoice Number',refnum:'102140',vendor:'Allen Lund Company, LLC',date:'12/16/2026',days:6,amt:3800.0,desc:'Invoicing - AP Charge',status:'within'},
+  {reftype:'Invoice Number',refnum:'102145',vendor:'Allen Lund Company, LLC',date:'12/17/2026',days:5,amt:3800.0,desc:'Invoicing - AP Charge',status:'within'},
+  {reftype:'Invoice Number',refnum:'102147',vendor:'Allen Lund Company, LLC',date:'12/21/2026',days:1,amt:3800.0,desc:'Invoicing - AP Charge',status:'within'},
+  {reftype:'Invoice Number',refnum:'2610177',vendor:'Fresh Taste Produce U.S.A & Associates',date:'07/22/2026',days:153,amt:150.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'2610544',vendor:'Fresh Taste Produce U.S.A & Associates',date:'09/28/2026',days:85,amt:126.5,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'2610545',vendor:'Fresh Taste Produce U.S.A & Associates',date:'10/02/2026',days:81,amt:131.25,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'2650337',vendor:'TLS Services',date:'12/17/2026',days:5,amt:315.0,desc:'Invoicing - AP Charge',status:'within'},
+  {reftype:'Invoice Number',refnum:'2650339',vendor:'TLS Services',date:'12/17/2026',days:5,amt:575.0,desc:'Invoicing - AP Charge',status:'within'},
+  {reftype:'Invoice Number',refnum:'2670331',vendor:'TLS Services',date:'08/20/2026',days:124,amt:300.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'2671188',vendor:'TLS Services',date:'08/27/2026',days:117,amt:115.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'2671640',vendor:'VISTA VINEYARDS LLC',date:'11/03/2026',days:49,amt:25.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'2672683',vendor:'TLS Services',date:'11/17/2026',days:35,amt:300.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'2672684',vendor:'TLS Services',date:'11/17/2026',days:35,amt:115.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'2672685',vendor:'TLS Services',date:'11/17/2026',days:35,amt:115.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'2672709',vendor:'Allen Lund Company, LLC',date:'12/05/2026',days:17,amt:8800.0,desc:'Invoicing - AP Charge',status:'within'},
+  {reftype:'Invoice Number',refnum:'2690235A',vendor:'Allen Lund Company, LLC',date:'09/03/2026',days:110,amt:2628.8,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'2690287',vendor:'Fresh Taste Produce U.S.A & Associates',date:'08/10/2026',days:134,amt:990.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'2690288',vendor:'Fresh Taste Produce U.S.A & Associates',date:'08/10/2026',days:134,amt:945.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'2690349',vendor:'Fresh Taste Produce U.S.A & Associates',date:'08/27/2026',days:117,amt:975.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'2690403',vendor:'Fresh Taste Produce U.S.A & Associates',date:'09/09/2026',days:104,amt:300.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'2690514',vendor:'VISTA VINEYARDS LLC',date:'11/02/2026',days:50,amt:25.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'2690519',vendor:'VISTA VINEYARDS LLC',date:'11/04/2026',days:48,amt:25.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'2690526',vendor:'VISTA VINEYARDS LLC',date:'11/02/2026',days:50,amt:25.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'2690527',vendor:'VISTA VINEYARDS LLC',date:'11/04/2026',days:48,amt:25.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'Invoice Number',refnum:'2690540',vendor:'VISTA VINEYARDS LLC',date:'11/03/2026',days:49,amt:25.0,desc:'Invoicing - AP Charge',status:'outside'},
+  {reftype:'PO Number',refnum:'100321',vendor:'Mid Valley Packaging & Supply Co.',date:'09/27/2026',days:86,amt:460.0,desc:'Purchase Order - AP Charge',status:'outside'},
+  {reftype:'PO Number',refnum:'100333',vendor:'Delta Trak Inc.',date:'10/01/2026',days:82,amt:58.1,desc:'Purchase Order - AP Charge',status:'outside'},
+  {reftype:'PO Number',refnum:'102112A',vendor:'Allen Lund Company, LLC',date:'11/23/2026',days:29,amt:13700.0,desc:'Purchase Order - AP Charge',status:'within'},
+  {reftype:'Receiving Entry Number',refnum:'5903',vendor:'JR AG SERVICE LLC',date:'08/04/2026',days:140,amt:200.0,desc:'Receiving - AP Charge',status:'outside'},
+  {reftype:'Repack Run Number',refnum:'1108',vendor:'COLUMBINE VINEYARDS',date:'12/02/2026',days:20,amt:353.7,desc:'Repacking - AP Charge',status:'within'},
+  {reftype:'Repack Run Number',refnum:'1109',vendor:'COLUMBINE VINEYARDS',date:'12/03/2026',days:19,amt:589.2,desc:'Repacking - AP Charge',status:'within'},
+  {reftype:'Repack Run Number',refnum:'1110',vendor:'COLUMBINE VINEYARDS',date:'12/03/2026',days:19,amt:17.7,desc:'Repacking - AP Charge',status:'within'},
+  {reftype:'Repack Run Number',refnum:'1159',vendor:'COLUMBINE VINEYARDS',date:'12/08/2026',days:14,amt:553.2,desc:'Repacking - AP Charge',status:'within'},
+  {reftype:'Repack Run Number',refnum:'1171',vendor:'COLUMBINE VINEYARDS',date:'12/08/2026',days:14,amt:0.6,desc:'Repacking - AP Charge',status:'within'},
+  {reftype:'Repack Run Number',refnum:'1172',vendor:'COLUMBINE VINEYARDS',date:'12/10/2026',days:12,amt:679.2,desc:'Repacking - AP Charge',status:'within'},
+  {reftype:'Repack Run Number',refnum:'1174',vendor:'COLUMBINE VINEYARDS',date:'12/10/2026',days:12,amt:27.9,desc:'Repacking - AP Charge',status:'within'},
+  {reftype:'Repack Run Number',refnum:'1176',vendor:'COLUMBINE VINEYARDS',date:'12/14/2026',days:8,amt:502.5,desc:'Repacking - AP Charge',status:'within'},
+  {reftype:'Repack Run Number',refnum:'1178',vendor:'COLUMBINE VINEYARDS',date:'12/18/2026',days:4,amt:42.0,desc:'Repacking - AP Charge',status:'within'},
+  {reftype:'Repack Run Number',refnum:'1179',vendor:'COLUMBINE VINEYARDS',date:'12/18/2026',days:4,amt:3.9,desc:'Repacking - AP Charge',status:'within'},
+  {reftype:'Transfer Order Number',refnum:'100342',vendor:'La Jolla Cold Storage, LLC',date:'06/23/2026',days:182,amt:952.0,desc:'Transfer - AP Charge',status:'outside'},
+  {reftype:'Transfer Order Number',refnum:'100388',vendor:'La Jolla Cold Storage, LLC',date:'06/30/2026',days:175,amt:-2496.0,desc:'Transfer - AP Charge',status:'outside'},
+  {reftype:'Transfer Order Number',refnum:'100389',vendor:'La Jolla Cold Storage, LLC',date:'07/01/2026',days:174,amt:-2628.6,desc:'Transfer - AP Charge',status:'outside'},
+  {reftype:'Transfer Order Number',refnum:'101275',vendor:'JR AG SERVICE LLC',date:'09/01/2026',days:112,amt:400.0,desc:'Transfer - AP Charge',status:'outside'},
+  {reftype:'Transfer Order Number',refnum:'101387',vendor:'La Jolla Cold Storage, LLC',date:'09/08/2026',days:105,amt:-640.0,desc:'Transfer - AP Charge',status:'outside'},
+  {reftype:'Transfer Order Number',refnum:'101445',vendor:'La Jolla Cold Storage, LLC',date:'09/09/2026',days:104,amt:-1440.0,desc:'Transfer - AP Charge',status:'outside'},
+  {reftype:'Transfer Order Number',refnum:'101461',vendor:'La Jolla Cold Storage, LLC',date:'09/10/2026',days:103,amt:-1280.0,desc:'Transfer - AP Charge',status:'outside'},
+  {reftype:'Transfer Order Number',refnum:'101497',vendor:'La Jolla Cold Storage, LLC',date:'09/11/2026',days:102,amt:-1600.0,desc:'Transfer - AP Charge',status:'outside'},
 ].map(p => ({...p, status: p.days > 30 ? 'outside' : 'within'}));
 
 const GL_COLORS = {
@@ -892,10 +892,10 @@ function renderGL() {
 ['g-f-status','g-f-desc','g-f-reftype','g-f-vendor'].forEach(id => document.getElementById(id).addEventListener('change', renderGL));
 
 const QP = [
-  {refnum:'102139',vendor:'Classic Harvest, LLC',date:'12/18/2026',days:3,amt:7200.0,status:'within'},
-  {refnum:'102140',vendor:'Classic Harvest, LLC',date:'12/16/2026',days:5,amt:6300.0,status:'within'},
-  {refnum:'102147',vendor:'Classic Harvest, LLC',date:'12/21/2026',days:0,amt:3800.0,status:'within'},
-  {refnum:'2672709',vendor:'Summit Produce, Inc.',date:'12/05/2026',days:16,amt:79200.0,status:'within'},
+  {refnum:'102139',vendor:'Classic Harvest, LLC',date:'12/18/2026',days:4,amt:7200.0,status:'within'},
+  {refnum:'102140',vendor:'Classic Harvest, LLC',date:'12/16/2026',days:6,amt:6300.0,status:'within'},
+  {refnum:'102147',vendor:'Classic Harvest, LLC',date:'12/21/2026',days:1,amt:3800.0,status:'within'},
+  {refnum:'2672709',vendor:'Summit Produce, Inc.',date:'12/05/2026',days:17,amt:79200.0,status:'within'},
 ];
 
 state.qp = { sortKey:'days', sortDir:-1 };
